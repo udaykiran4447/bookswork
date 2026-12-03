@@ -1,0 +1,5 @@
+streamlit>=1.37
+pandas
+numpy
+openpyxl
+xlrd>=2.0.1   # only needed if your export is a genuine old-format .xls
